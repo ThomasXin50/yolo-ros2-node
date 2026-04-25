@@ -1,0 +1,3 @@
+[console_scripts]
+yolo_zed_node = yolo_zed_detector.yolo_zed_node:main
+

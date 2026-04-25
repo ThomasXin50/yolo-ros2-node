@@ -1,0 +1,7 @@
+{
+  "package_name": "yolo_zed_detector_msgs",
+  "non_idl_tuples": [
+    "/home/thoma/yolo-ros/src/yolo_zed_detector_msgs:msg/YoloDetection.msg",
+    "/home/thoma/yolo-ros/src/yolo_zed_detector_msgs:msg/YoloDetectionArray.msg"
+  ]
+}

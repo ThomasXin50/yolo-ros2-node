@@ -1,0 +1,110 @@
+[0.000000] (-) TimerEvent: {}
+[0.000612] (-) JobUnselected: {'identifier': 'yolo_zed_detector'}
+[0.000731] (yolo_zed_detector_msgs) JobQueued: {'identifier': 'yolo_zed_detector_msgs', 'dependencies': OrderedDict()}
+[0.000847] (yolo_zed_detector_msgs) JobStarted: {'identifier': 'yolo_zed_detector_msgs'}
+[0.023408] (yolo_zed_detector_msgs) JobProgress: {'identifier': 'yolo_zed_detector_msgs', 'progress': 'cmake'}
+[0.026232] (yolo_zed_detector_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/thoma/yolo-ros/src/yolo_zed_detector_msgs', '-DCMAKE_INSTALL_PREFIX=/home/thoma/yolo-ros/install/yolo_zed_detector_msgs'], 'cwd': '/home/thoma/yolo-ros/build/yolo_zed_detector_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'thoma'), ('SHLVL', '1'), ('WT_PROFILE_ID', '{deb4c597-5850-5679-976d-1675ac0fa14f}'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/thoma'), ('OLDPWD', '/home/thoma'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('LOGNAME', 'thoma'), ('NAME', 'WIN-NLIM61P7S5N'), ('WSL_INTEROP', '/run/WSL/335_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('TERM', 'xterm-256color'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/Tailscale/:/mnt/c/Users/thoma/AppData/Local/Programs/Python/Python313/Scripts/:/mnt/c/Users/thoma/AppData/Local/Programs/Python/Python313/:/mnt/c/Users/thoma/AppData/Local/Programs/Python/Python312:/mnt/c/Users/thoma/AppData/Local/Python/bin:/mnt/c/Users/thoma/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/thoma/AppData/Roaming/npm:/snap/bin'), ('WT_SESSION', '14ccff28-b73a-4a9e-a947-c19eb094ec42'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/thoma/yolo-ros/build/yolo_zed_detector_msgs'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[0.097396] (-) TimerEvent: {}
+[0.198288] (-) TimerEvent: {}
+[0.299076] (-) TimerEvent: {}
+[0.400159] (-) TimerEvent: {}
+[0.502278] (-) TimerEvent: {}
+[0.603213] (-) TimerEvent: {}
+[0.604731] (yolo_zed_detector_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.703428] (-) TimerEvent: {}
+[0.804221] (-) TimerEvent: {}
+[0.905037] (-) TimerEvent: {}
+[1.006008] (-) TimerEvent: {}
+[1.106941] (-) TimerEvent: {}
+[1.208064] (-) TimerEvent: {}
+[1.309562] (-) TimerEvent: {}
+[1.410494] (-) TimerEvent: {}
+[1.511414] (-) TimerEvent: {}
+[1.612296] (-) TimerEvent: {}
+[1.712992] (-) TimerEvent: {}
+[1.813905] (-) TimerEvent: {}
+[1.914904] (-) TimerEvent: {}
+[2.006543] (yolo_zed_detector_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[2.015149] (-) TimerEvent: {}
+[2.115943] (-) TimerEvent: {}
+[2.216632] (-) TimerEvent: {}
+[2.317314] (-) TimerEvent: {}
+[2.418103] (-) TimerEvent: {}
+[2.518948] (-) TimerEvent: {}
+[2.620005] (-) TimerEvent: {}
+[2.721027] (-) TimerEvent: {}
+[2.821892] (-) TimerEvent: {}
+[2.922795] (-) TimerEvent: {}
+[2.997690] (yolo_zed_detector_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[3.023027] (-) TimerEvent: {}
+[3.123647] (-) TimerEvent: {}
+[3.224498] (-) TimerEvent: {}
+[3.326057] (-) TimerEvent: {}
+[3.334753] (yolo_zed_detector_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.341935] (yolo_zed_detector_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.349344] (yolo_zed_detector_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.350807] (yolo_zed_detector_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.357053] (yolo_zed_detector_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.426349] (-) TimerEvent: {}
+[3.527269] (-) TimerEvent: {}
+[3.628517] (-) TimerEvent: {}
+[3.650194] (yolo_zed_detector_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.656452] (yolo_zed_detector_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.656749] (yolo_zed_detector_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.657164] (yolo_zed_detector_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.728741] (-) TimerEvent: {}
+[3.829498] (-) TimerEvent: {}
+[3.930328] (-) TimerEvent: {}
+[4.031348] (-) TimerEvent: {}
+[4.132814] (-) TimerEvent: {}
+[4.233730] (-) TimerEvent: {}
+[4.334683] (-) TimerEvent: {}
+[4.435614] (-) TimerEvent: {}
+[4.536695] (-) TimerEvent: {}
+[4.637523] (-) TimerEvent: {}
+[4.738153] (-) TimerEvent: {}
+[4.838828] (-) TimerEvent: {}
+[4.939664] (-) TimerEvent: {}
+[5.040739] (-) TimerEvent: {}
+[5.141686] (-) TimerEvent: {}
+[5.242604] (-) TimerEvent: {}
+[5.343533] (-) TimerEvent: {}
+[5.444592] (-) TimerEvent: {}
+[5.545625] (-) TimerEvent: {}
+[5.646482] (-) TimerEvent: {}
+[5.747213] (-) TimerEvent: {}
+[5.848357] (-) TimerEvent: {}
+[5.949265] (-) TimerEvent: {}
+[6.050029] (-) TimerEvent: {}
+[6.150705] (-) TimerEvent: {}
+[6.251564] (-) TimerEvent: {}
+[6.352564] (-) TimerEvent: {}
+[6.453376] (-) TimerEvent: {}
+[6.554092] (-) TimerEvent: {}
+[6.655307] (-) TimerEvent: {}
+[6.756126] (-) TimerEvent: {}
+[6.856746] (-) TimerEvent: {}
+[6.957466] (-) TimerEvent: {}
+[7.052946] (yolo_zed_detector_msgs) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:4 (find_package):\n'}
+[7.053601] (yolo_zed_detector_msgs) StderrLine: {'line': b'  By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project\n'}
+[7.053733] (yolo_zed_detector_msgs) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[7.053833] (yolo_zed_detector_msgs) StderrLine: {'line': b'  "ament_cmake", but CMake did not find one.\n'}
+[7.053927] (yolo_zed_detector_msgs) StderrLine: {'line': b'\n'}
+[7.054022] (yolo_zed_detector_msgs) StderrLine: {'line': b'  Could not find a package configuration file provided by "ament_cmake" with\n'}
+[7.054127] (yolo_zed_detector_msgs) StderrLine: {'line': b'  any of the following names:\n'}
+[7.054217] (yolo_zed_detector_msgs) StderrLine: {'line': b'\n'}
+[7.054302] (yolo_zed_detector_msgs) StderrLine: {'line': b'    ament_cmakeConfig.cmake\n'}
+[7.054389] (yolo_zed_detector_msgs) StderrLine: {'line': b'    ament_cmake-config.cmake\n'}
+[7.054481] (yolo_zed_detector_msgs) StderrLine: {'line': b'\n'}
+[7.054933] (yolo_zed_detector_msgs) StderrLine: {'line': b'  Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set\n'}
+[7.055041] (yolo_zed_detector_msgs) StderrLine: {'line': b'  "ament_cmake_DIR" to a directory containing one of the above files.  If\n'}
+[7.055118] (yolo_zed_detector_msgs) StderrLine: {'line': b'  "ament_cmake" provides a separate development package or SDK, be sure it\n'}
+[7.055181] (yolo_zed_detector_msgs) StderrLine: {'line': b'  has been installed.\n'}
+[7.055281] (yolo_zed_detector_msgs) StderrLine: {'line': b'\n'}
+[7.055373] (yolo_zed_detector_msgs) StderrLine: {'line': b'\x1b[0m\n'}
+[7.055478] (yolo_zed_detector_msgs) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[7.055606] (yolo_zed_detector_msgs) StdoutLine: {'line': b'See also "/home/thoma/yolo-ros/build/yolo_zed_detector_msgs/CMakeFiles/CMakeOutput.log".\n'}
+[7.057687] (-) TimerEvent: {}
+[7.060928] (yolo_zed_detector_msgs) CommandEnded: {'returncode': 1}
+[7.062548] (yolo_zed_detector_msgs) JobEnded: {'identifier': 'yolo_zed_detector_msgs', 'rc': 1}
+[7.073651] (-) EventReactorShutdown: {}

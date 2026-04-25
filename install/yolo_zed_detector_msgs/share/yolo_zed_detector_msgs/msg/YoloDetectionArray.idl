@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from yolo_zed_detector_msgs/msg/YoloDetectionArray.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+#include "yolo_zed_detector_msgs/msg/YoloDetection.idl"
+
+module yolo_zed_detector_msgs {
+  module msg {
+    struct YoloDetectionArray {
+      std_msgs::msg::Header header;
+
+      sequence<yolo_zed_detector_msgs::msg::YoloDetection> detections;
+
+      float camera_fps;
+
+      uint32 frame_width;
+
+      uint32 frame_height;
+    };
+  };
+};

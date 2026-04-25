@@ -1,0 +1,2 @@
+Invoking command in '/home/thoma/yolo-ros/build/yolo_zed_detector_msgs': /usr/bin/cmake /home/thoma/yolo-ros/src/yolo_zed_detector_msgs -DCMAKE_INSTALL_PREFIX=/home/thoma/yolo-ros/install/yolo_zed_detector_msgs
+Invoked command in '/home/thoma/yolo-ros/build/yolo_zed_detector_msgs' returned '1': /usr/bin/cmake /home/thoma/yolo-ros/src/yolo_zed_detector_msgs -DCMAKE_INSTALL_PREFIX=/home/thoma/yolo-ros/install/yolo_zed_detector_msgs

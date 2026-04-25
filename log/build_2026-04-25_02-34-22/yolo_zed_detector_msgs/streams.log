@@ -1,0 +1,21 @@
+[0.029s] Invoking command in '/home/thoma/yolo-ros/build/yolo_zed_detector_msgs': /usr/bin/cmake /home/thoma/yolo-ros/src/yolo_zed_detector_msgs -DCMAKE_INSTALL_PREFIX=/home/thoma/yolo-ros/install/yolo_zed_detector_msgs
+[3.252s] [31mCMake Error at CMakeLists.txt:4 (find_package):
+[3.252s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[3.252s]   has asked CMake to find a package configuration file provided by
+[3.252s]   "ament_cmake", but CMake did not find one.
+[3.252s] 
+[3.252s]   Could not find a package configuration file provided by "ament_cmake" with
+[3.252s]   any of the following names:
+[3.252s] 
+[3.252s]     ament_cmakeConfig.cmake
+[3.252s]     ament_cmake-config.cmake
+[3.252s] 
+[3.252s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[3.253s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[3.253s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[3.253s]   has been installed.
+[3.253s] 
+[3.253s] [0m
+[3.253s] -- Configuring incomplete, errors occurred!
+[3.253s] See also "/home/thoma/yolo-ros/build/yolo_zed_detector_msgs/CMakeFiles/CMakeOutput.log".
+[3.268s] Invoked command in '/home/thoma/yolo-ros/build/yolo_zed_detector_msgs' returned '1': /usr/bin/cmake /home/thoma/yolo-ros/src/yolo_zed_detector_msgs -DCMAKE_INSTALL_PREFIX=/home/thoma/yolo-ros/install/yolo_zed_detector_msgs

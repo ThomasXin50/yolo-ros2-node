@@ -1,0 +1,40 @@
+running egg_info
+creating ../../build/yolo_zed_detector/yolo_zed_detector.egg-info
+writing ../../build/yolo_zed_detector/yolo_zed_detector.egg-info/PKG-INFO
+writing dependency_links to ../../build/yolo_zed_detector/yolo_zed_detector.egg-info/dependency_links.txt
+writing entry points to ../../build/yolo_zed_detector/yolo_zed_detector.egg-info/entry_points.txt
+writing requirements to ../../build/yolo_zed_detector/yolo_zed_detector.egg-info/requires.txt
+writing top-level names to ../../build/yolo_zed_detector/yolo_zed_detector.egg-info/top_level.txt
+writing manifest file '../../build/yolo_zed_detector/yolo_zed_detector.egg-info/SOURCES.txt'
+reading manifest file '../../build/yolo_zed_detector/yolo_zed_detector.egg-info/SOURCES.txt'
+writing manifest file '../../build/yolo_zed_detector/yolo_zed_detector.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/thoma/yolo-ros/build/yolo_zed_detector/build
+creating /home/thoma/yolo-ros/build/yolo_zed_detector/build/lib
+creating /home/thoma/yolo-ros/build/yolo_zed_detector/build/lib/yolo_zed_detector
+copying yolo_zed_detector/yolo_zed_node.py -> /home/thoma/yolo-ros/build/yolo_zed_detector/build/lib/yolo_zed_detector
+copying yolo_zed_detector/__init__.py -> /home/thoma/yolo-ros/build/yolo_zed_detector/build/lib/yolo_zed_detector
+running install
+running install_lib
+creating /home/thoma/yolo-ros/install/yolo_zed_detector/lib/python3.10/site-packages/yolo_zed_detector
+copying /home/thoma/yolo-ros/build/yolo_zed_detector/build/lib/yolo_zed_detector/yolo_zed_node.py -> /home/thoma/yolo-ros/install/yolo_zed_detector/lib/python3.10/site-packages/yolo_zed_detector
+copying /home/thoma/yolo-ros/build/yolo_zed_detector/build/lib/yolo_zed_detector/__init__.py -> /home/thoma/yolo-ros/install/yolo_zed_detector/lib/python3.10/site-packages/yolo_zed_detector
+byte-compiling /home/thoma/yolo-ros/install/yolo_zed_detector/lib/python3.10/site-packages/yolo_zed_detector/yolo_zed_node.py to yolo_zed_node.cpython-310.pyc
+byte-compiling /home/thoma/yolo-ros/install/yolo_zed_detector/lib/python3.10/site-packages/yolo_zed_detector/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/thoma/yolo-ros/install/yolo_zed_detector/share/ament_index
+creating /home/thoma/yolo-ros/install/yolo_zed_detector/share/ament_index/resource_index
+creating /home/thoma/yolo-ros/install/yolo_zed_detector/share/ament_index/resource_index/packages
+copying resource/yolo_zed_detector -> /home/thoma/yolo-ros/install/yolo_zed_detector/share/ament_index/resource_index/packages
+copying package.xml -> /home/thoma/yolo-ros/install/yolo_zed_detector/share/yolo_zed_detector
+creating /home/thoma/yolo-ros/install/yolo_zed_detector/share/yolo_zed_detector/launch
+copying launch/yolo_zed.launch.py -> /home/thoma/yolo-ros/install/yolo_zed_detector/share/yolo_zed_detector/launch
+creating /home/thoma/yolo-ros/install/yolo_zed_detector/share/yolo_zed_detector/config
+copying config/classes.yaml -> /home/thoma/yolo-ros/install/yolo_zed_detector/share/yolo_zed_detector/config
+copying config/yolo_zed_params.yaml -> /home/thoma/yolo-ros/install/yolo_zed_detector/share/yolo_zed_detector/config
+running install_egg_info
+Copying ../../build/yolo_zed_detector/yolo_zed_detector.egg-info to /home/thoma/yolo-ros/install/yolo_zed_detector/lib/python3.10/site-packages/yolo_zed_detector-1.0.0-py3.10.egg-info
+running install_scripts
+Installing yolo_zed_node script to /home/thoma/yolo-ros/install/yolo_zed_detector/lib/yolo_zed_detector
+writing list of installed files to '/home/thoma/yolo-ros/build/yolo_zed_detector/install.log'

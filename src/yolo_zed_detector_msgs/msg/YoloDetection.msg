@@ -1,0 +1,15 @@
+std_msgs/Header header
+int32   class_id
+string  class_name
+float32 confidence
+bool    detected
+int32   bbox_x
+int32   bbox_y
+int32   bbox_w
+int32   bbox_h
+float32 distance_m
+float32 distance_min_m
+float32 distance_max_m
+float32 x_m
+float32 y_m
+float32 z_m

@@ -1,0 +1,21 @@
+[1.180s] Invoking command in '/home/thoma/yolo-ros/src/yolo_zed_detector': PYTHONPATH=/home/thoma/yolo-ros/build/yolo_zed_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/thoma/yolo-ros/install/yolo_zed_detector/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolo_zed_detector build --build-base /home/thoma/yolo-ros/build/yolo_zed_detector/build install --record /home/thoma/yolo-ros/build/yolo_zed_detector/install.log --single-version-externally-managed install_data
+[2.046s] running egg_info
+[2.047s] writing ../../build/yolo_zed_detector/yolo_zed_detector.egg-info/PKG-INFO
+[2.048s] writing dependency_links to ../../build/yolo_zed_detector/yolo_zed_detector.egg-info/dependency_links.txt
+[2.048s] writing entry points to ../../build/yolo_zed_detector/yolo_zed_detector.egg-info/entry_points.txt
+[2.048s] writing requirements to ../../build/yolo_zed_detector/yolo_zed_detector.egg-info/requires.txt
+[2.048s] writing top-level names to ../../build/yolo_zed_detector/yolo_zed_detector.egg-info/top_level.txt
+[2.052s] reading manifest file '../../build/yolo_zed_detector/yolo_zed_detector.egg-info/SOURCES.txt'
+[2.054s] writing manifest file '../../build/yolo_zed_detector/yolo_zed_detector.egg-info/SOURCES.txt'
+[2.054s] running build
+[2.054s] running build_py
+[2.055s] running install
+[2.055s] running install_lib
+[2.060s] running install_data
+[2.061s] running install_egg_info
+[2.066s] removing '/home/thoma/yolo-ros/install/yolo_zed_detector/lib/python3.10/site-packages/yolo_zed_detector-1.0.0-py3.10.egg-info' (and everything under it)
+[2.066s] Copying ../../build/yolo_zed_detector/yolo_zed_detector.egg-info to /home/thoma/yolo-ros/install/yolo_zed_detector/lib/python3.10/site-packages/yolo_zed_detector-1.0.0-py3.10.egg-info
+[2.068s] running install_scripts
+[2.116s] Installing yolo_zed_node script to /home/thoma/yolo-ros/install/yolo_zed_detector/lib/yolo_zed_detector
+[2.117s] writing list of installed files to '/home/thoma/yolo-ros/build/yolo_zed_detector/install.log'
+[2.154s] Invoked command in '/home/thoma/yolo-ros/src/yolo_zed_detector' returned '0': PYTHONPATH=/home/thoma/yolo-ros/build/yolo_zed_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/thoma/yolo-ros/install/yolo_zed_detector/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolo_zed_detector build --build-base /home/thoma/yolo-ros/build/yolo_zed_detector/build install --record /home/thoma/yolo-ros/build/yolo_zed_detector/install.log --single-version-externally-managed install_data

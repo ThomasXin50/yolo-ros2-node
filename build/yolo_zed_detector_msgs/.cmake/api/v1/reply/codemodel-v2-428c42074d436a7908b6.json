@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-603a870445c6aeb02121.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						18
+					]
+				},
+				{
+					"build" : "yolo_zed_detector_msgs__py",
+					"jsonFile" : "directory-yolo_zed_detector_msgs__py-3c470906d2fed4332ca0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/thoma/yolo-ros/build/yolo_zed_detector_msgs/yolo_zed_detector_msgs__py",
+					"targetIndexes" : 
+					[
+						5
+					]
+				},
+				{
+					"build" : "yolo_zed_detector_msgs__rs",
+					"jsonFile" : "directory-yolo_zed_detector_msgs__rs-afd2b10686233e4337c7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/thoma/yolo-ros/build/yolo_zed_detector_msgs/yolo_zed_detector_msgs__rs",
+					"targetIndexes" : 
+					[
+						17
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "yolo_zed_detector_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_yolo_zed_detector_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_yolo_zed_detector_msgs_egg-faf16b432c9f2d732b6a.json",
+					"name" : "ament_cmake_python_build_yolo_zed_detector_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_yolo_zed_detector_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_yolo_zed_detector_msgs-cac01a521720a6e81c57.json",
+					"name" : "ament_cmake_python_copy_yolo_zed_detector_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-9cb3031bb947fa5c4ba6.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "yolo_zed_detector_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-yolo_zed_detector_msgs-50c22b16f053d188fd33.json",
+					"name" : "yolo_zed_detector_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "yolo_zed_detector_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-yolo_zed_detector_msgs__cpp-456e88d18610ec7d960b.json",
+					"name" : "yolo_zed_detector_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "yolo_zed_detector_msgs__py::@665c58a861938ae0feb0",
+					"jsonFile" : "target-yolo_zed_detector_msgs__py-06587f2b86f4e4a63937.json",
+					"name" : "yolo_zed_detector_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "yolo_zed_detector_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-yolo_zed_detector_msgs__rosidl_generator_c-0888881cf5f2248c75bc.json",
+					"name" : "yolo_zed_detector_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "yolo_zed_detector_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-yolo_zed_detector_msgs__rosidl_generator_py-e42d6131d638c85c9d6a.json",
+					"name" : "yolo_zed_detector_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "yolo_zed_detector_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-yolo_zed_detector_msgs__rosidl_typesupport_c-ec4a58bd33f3e1630248.json",
+					"name" : "yolo_zed_detector_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "yolo_zed_detector_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-yolo_zed_detector_msgs__rosidl_typesupport_c__pyext-20cc1c66dfd036a314b1.json",
+					"name" : "yolo_zed_detector_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "yolo_zed_detector_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-yolo_zed_detector_msgs__rosidl_typesupport_cpp-46a9f962c1be2eddeb71.json",
+					"name" : "yolo_zed_detector_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "yolo_zed_detector_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-yolo_zed_detector_msgs__rosidl_typesupport_fastrtps_c-bb466b15175a98140e89.json",
+					"name" : "yolo_zed_detector_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "yolo_zed_detector_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-yolo_zed_detector_msgs__rosidl_typesupport_fastrtps_c__pyext-a278eb6285224144a2ed.json",
+					"name" : "yolo_zed_detector_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "yolo_zed_detector_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-yolo_zed_detector_msgs__rosidl_typesupport_fastrtps_cpp-239661599d924f8806cf.json",
+					"name" : "yolo_zed_detector_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "yolo_zed_detector_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-yolo_zed_detector_msgs__rosidl_typesupport_introspection_c-52a5a4e0c7bec7b8589c.json",
+					"name" : "yolo_zed_detector_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "yolo_zed_detector_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-yolo_zed_detector_msgs__rosidl_typesupport_introspection_c__pyext-9bc967cb58270219e55e.json",
+					"name" : "yolo_zed_detector_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "yolo_zed_detector_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-yolo_zed_detector_msgs__rosidl_typesupport_introspection_cpp-ebac059e12adacec008a.json",
+					"name" : "yolo_zed_detector_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "yolo_zed_detector_msgs__rs::@93e026e3cdab32778db3",
+					"jsonFile" : "target-yolo_zed_detector_msgs__rs-77fd62838849456efc76.json",
+					"name" : "yolo_zed_detector_msgs__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "yolo_zed_detector_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-yolo_zed_detector_msgs_uninstall-cd81720548ea09e84d38.json",
+					"name" : "yolo_zed_detector_msgs_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/thoma/yolo-ros/build/yolo_zed_detector_msgs",
+		"source" : "/home/thoma/yolo-ros/src/yolo_zed_detector_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

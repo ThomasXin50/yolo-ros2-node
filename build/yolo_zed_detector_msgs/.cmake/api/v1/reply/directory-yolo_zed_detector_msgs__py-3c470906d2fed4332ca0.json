@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "yolo_zed_detector_msgs__py",
+		"source" : "/home/thoma/yolo-ros/build/yolo_zed_detector_msgs/yolo_zed_detector_msgs__py"
+	}
+}
