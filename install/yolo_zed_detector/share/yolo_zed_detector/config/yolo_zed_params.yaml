@@ -1,12 +1,1 @@
-yolo_zed_node:
-  ros__parameters:
-    classes_yaml: "/ros2_ws/src/yolo_zed_detector/config/classes.yaml"
-    camera_resolution: 2
-    camera_fps: 30
-    depth_mode: 5
-    depth_min_m: 0.3
-    depth_max_m: 20.0
-    depth_sample_half_win: 2
-    confidence_thresh: 0.5
-    frame_id: "zed2_left_camera_frame"
-    topic_out: "yolo_detections"
+/home/thoma/yolo-ros/build/yolo_zed_detector/config/yolo_zed_params.yaml

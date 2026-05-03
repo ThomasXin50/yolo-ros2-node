@@ -1,0 +1,20 @@
+running develop
+running egg_info
+writing yolo_zed_detector.egg-info/PKG-INFO
+writing dependency_links to yolo_zed_detector.egg-info/dependency_links.txt
+writing entry points to yolo_zed_detector.egg-info/entry_points.txt
+writing requirements to yolo_zed_detector.egg-info/requires.txt
+writing top-level names to yolo_zed_detector.egg-info/top_level.txt
+reading manifest file 'yolo_zed_detector.egg-info/SOURCES.txt'
+writing manifest file 'yolo_zed_detector.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/thoma/yolo-ros/install/yolo_zed_detector/lib/python3.11/site-packages/yolo-zed-detector.egg-link (link to .)
+Installing yolo_zed_node script to /home/thoma/yolo-ros/install/yolo_zed_detector/lib/yolo_zed_detector
+
+Installed /home/thoma/yolo-ros/build/yolo_zed_detector
+running symlink_data
+symbolically linking /home/thoma/yolo-ros/build/yolo_zed_detector/resource/yolo_zed_detector -> /home/thoma/yolo-ros/install/yolo_zed_detector/share/ament_index/resource_index/packages
+symbolically linking /home/thoma/yolo-ros/build/yolo_zed_detector/package.xml -> /home/thoma/yolo-ros/install/yolo_zed_detector/share/yolo_zed_detector
+symbolically linking /home/thoma/yolo-ros/build/yolo_zed_detector/launch/yolo_zed.launch.py -> /home/thoma/yolo-ros/install/yolo_zed_detector/share/yolo_zed_detector/launch
+symbolically linking /home/thoma/yolo-ros/build/yolo_zed_detector/config/classes.yaml -> /home/thoma/yolo-ros/install/yolo_zed_detector/share/yolo_zed_detector/config
+symbolically linking /home/thoma/yolo-ros/build/yolo_zed_detector/config/yolo_zed_params.yaml -> /home/thoma/yolo-ros/install/yolo_zed_detector/share/yolo_zed_detector/config

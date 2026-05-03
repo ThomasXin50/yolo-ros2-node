@@ -1,0 +1,17 @@
+[3.055s] Invoking command in '/home/thoma/yolo-ros/build/yolo_zed_detector': AMENT_PREFIX_PATH=/home/thoma/yolo-ros/install/yolo_zed_detector_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/thoma/yolo-ros/install/yolo_zed_detector_msgs LD_LIBRARY_PATH=/home/thoma/yolo-ros/install/yolo_zed_detector_msgs/lib:${LD_LIBRARY_PATH} PIXI_PROMPT=(yolo-ros) PYTHONPATH=/home/thoma/yolo-ros/build/yolo_zed_detector/prefix_override:/home/thoma/yolo-ros/.pixi/envs/default/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/thoma/yolo-ros/install/yolo_zed_detector/lib/python3.10/site-packages:/home/thoma/yolo-ros/install/yolo_zed_detector_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /home/thoma/yolo-ros/.pixi/envs/default/bin/python3.10 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/thoma/yolo-ros/build/yolo_zed_detector/build --no-deps symlink_data
+[4.128s] running develop
+[4.841s] running egg_info
+[4.931s] writing yolo_zed_detector.egg-info/PKG-INFO
+[4.998s] writing dependency_links to yolo_zed_detector.egg-info/dependency_links.txt
+[5.208s] writing entry points to yolo_zed_detector.egg-info/entry_points.txt
+[5.347s] writing requirements to yolo_zed_detector.egg-info/requires.txt
+[5.417s] writing top-level names to yolo_zed_detector.egg-info/top_level.txt
+[5.537s] reading manifest file 'yolo_zed_detector.egg-info/SOURCES.txt'
+[5.540s] writing manifest file 'yolo_zed_detector.egg-info/SOURCES.txt'
+[5.680s] running build_ext
+[5.681s] Creating /home/thoma/yolo-ros/install/yolo_zed_detector/lib/python3.10/site-packages/yolo-zed-detector.egg-link (link to .)
+[5.682s] Installing yolo_zed_node script to /home/thoma/yolo-ros/install/yolo_zed_detector/lib/yolo_zed_detector
+[5.683s] 
+[5.683s] Installed /home/thoma/yolo-ros/build/yolo_zed_detector
+[5.683s] running symlink_data
+[5.752s] Invoked command in '/home/thoma/yolo-ros/build/yolo_zed_detector' returned '0': AMENT_PREFIX_PATH=/home/thoma/yolo-ros/install/yolo_zed_detector_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/thoma/yolo-ros/install/yolo_zed_detector_msgs LD_LIBRARY_PATH=/home/thoma/yolo-ros/install/yolo_zed_detector_msgs/lib:${LD_LIBRARY_PATH} PIXI_PROMPT=(yolo-ros) PYTHONPATH=/home/thoma/yolo-ros/build/yolo_zed_detector/prefix_override:/home/thoma/yolo-ros/.pixi/envs/default/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/thoma/yolo-ros/install/yolo_zed_detector/lib/python3.10/site-packages:/home/thoma/yolo-ros/install/yolo_zed_detector_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /home/thoma/yolo-ros/.pixi/envs/default/bin/python3.10 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/thoma/yolo-ros/build/yolo_zed_detector/build --no-deps symlink_data

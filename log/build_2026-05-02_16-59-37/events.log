@@ -1,0 +1,78 @@
+[0.000000] (-) TimerEvent: {}
+[0.000259] (-) JobUnselected: {'identifier': 'yolo_zed_detector_msgs'}
+[0.000354] (yolo_zed_detector) JobQueued: {'identifier': 'yolo_zed_detector', 'dependencies': OrderedDict([('yolo_zed_detector_msgs', '/home/thoma/yolo-ros/install/yolo_zed_detector_msgs')])}
+[0.002860] (yolo_zed_detector) JobStarted: {'identifier': 'yolo_zed_detector'}
+[0.102138] (-) TimerEvent: {}
+[0.204222] (-) TimerEvent: {}
+[0.308497] (-) TimerEvent: {}
+[0.413894] (-) TimerEvent: {}
+[0.518156] (-) TimerEvent: {}
+[0.622222] (-) TimerEvent: {}
+[0.726238] (-) TimerEvent: {}
+[0.829939] (-) TimerEvent: {}
+[0.934579] (-) TimerEvent: {}
+[1.039232] (-) TimerEvent: {}
+[1.143208] (-) TimerEvent: {}
+[1.247184] (-) TimerEvent: {}
+[1.349781] (-) TimerEvent: {}
+[1.453842] (-) TimerEvent: {}
+[1.554769] (-) TimerEvent: {}
+[1.658786] (-) TimerEvent: {}
+[1.762831] (-) TimerEvent: {}
+[1.866968] (-) TimerEvent: {}
+[1.971452] (-) TimerEvent: {}
+[2.075420] (-) TimerEvent: {}
+[2.179683] (-) TimerEvent: {}
+[2.284312] (-) TimerEvent: {}
+[2.389093] (-) TimerEvent: {}
+[2.493415] (-) TimerEvent: {}
+[2.597942] (-) TimerEvent: {}
+[2.702605] (-) TimerEvent: {}
+[2.806709] (-) TimerEvent: {}
+[2.910805] (-) TimerEvent: {}
+[3.014875] (-) TimerEvent: {}
+[3.054286] (yolo_zed_detector) Command: {'cmd': ['/home/thoma/yolo-ros/.pixi/envs/default/bin/python3.10', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/thoma/yolo-ros/build/yolo_zed_detector/build', '--no-deps', 'symlink_data'], 'cwd': '/home/thoma/yolo-ros/build/yolo_zed_detector', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'PIXI_ENVIRONMENT_NAME': 'default', 'USER': 'thoma', 'PIXI_EXE': '/home/thoma/.pixi/bin/pixi', 'LD_LIBRARY_PATH': '/home/thoma/yolo-ros/install/yolo_zed_detector_msgs/lib:/home/thoma/yolo-ros/.pixi/envs/default/opt/rviz_ogre_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'ROS_ETC_DIR': '/home/thoma/yolo-ros/.pixi/envs/default/etc/ros', 'SHLVL': '2', 'WT_PROFILE_ID': '{deb4c597-5850-5679-976d-1675ac0fa14f}', 'CONDA_SHLVL': '1', 'HOME': '/home/thoma', 'OLDPWD': '/home/thoma/yolo-ros', 'ROS_PYTHON_VERSION': '3', 'PIXI_IN_SHELL': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu-22.04', 'ROS_DISTRO': 'humble', 'WAYLAND_DISPLAY': 'wayland-0', 'LOGNAME': 'thoma', 'NAME': 'WIN-NLIM61P7S5N', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', 'WSL_INTEROP': '/run/WSL/345_interop', '_': '/home/thoma/.pixi/bin/pixi', 'ROS_VERSION': '2', 'PIXI_ENVIRONMENT_PLATFORMS': 'linux-64', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '0', 'ROS_OS_OVERRIDE': 'conda:linux', 'PATH': '/home/thoma/yolo-ros/.pixi/envs/default/bin:/opt/ros/humble/bin:/home/thoma/.pixi/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/Tailscale/:/mnt/c/Users/thoma/AppData/Local/Programs/Python/Python313/Scripts/:/mnt/c/Users/thoma/AppData/Local/Programs/Python/Python313/:/mnt/c/Users/thoma/AppData/Local/Programs/Python/Python312:/mnt/c/Users/thoma/AppData/Local/Python/bin:/mnt/c/Users/thoma/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/thoma/AppData/Roaming/npm:/mnt/c/Users/thoma/AppData/Local/Programs/Python/Python314/Scripts:/snap/bin', 'PROJ_NETWORK': 'ON', 'PIXI_PROJECT_VERSION': '0.1.0', 'PROJ_DATA': '/home/thoma/yolo-ros/.pixi/envs/default/share/proj', 'WT_SESSION': 'd4714a88-5b0f-457a-9c2a-0e00d2616261', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/thoma/yolo-ros/install/yolo_zed_detector_msgs:/home/thoma/yolo-ros/.pixi/envs/default', 'GSETTINGS_SCHEMA_DIR': '/home/thoma/yolo-ros/.pixi/envs/default/share/glib-2.0/schemas', 'PIXI_PROMPT': '(yolo-ros)', 'XML_CATALOG_FILES': 'file:///home/thoma/yolo-ros/.pixi/envs/default/etc/xml/catalog file:///etc/xml/catalog', 'SHELL': '/bin/bash', 'CONDA_DEFAULT_ENV': 'yolo-ros', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PIXI_PROJECT_ROOT': '/home/thoma/yolo-ros', 'PIXI_PROJECT_MANIFEST': '/home/thoma/yolo-ros/pixi.toml', 'PWD': '/home/thoma/yolo-ros/build/yolo_zed_detector', 'PIXI_PROJECT_NAME': 'yolo-ros', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/thoma/yolo-ros/build/yolo_zed_detector/prefix_override:/home/thoma/yolo-ros/.pixi/envs/default/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/thoma/yolo-ros/install/yolo_zed_detector/lib/python3.10/site-packages:/home/thoma/yolo-ros/install/yolo_zed_detector_msgs/local/lib/python3.10/dist-packages:/home/thoma/yolo-ros/.pixi/envs/default/lib/python310/site-packages:/home/thoma/yolo-ros/.pixi/envs/default/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'CONDA_PREFIX': '/home/thoma/yolo-ros/.pixi/envs/default', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'COLCON': '1', 'HOSTTYPE': 'x86_64', 'WSL2_GUI_APPS_ENABLED': '1', 'INIT_CWD': '/home/thoma/yolo-ros', 'WSLENV': 'WT_SESSION:WT_PROFILE_ID:', 'CMAKE_PREFIX_PATH': '/home/thoma/yolo-ros/install/yolo_zed_detector_msgs'}, 'shell': False}
+[3.117058] (-) TimerEvent: {}
+[3.221088] (-) TimerEvent: {}
+[3.325397] (-) TimerEvent: {}
+[3.429957] (-) TimerEvent: {}
+[3.534837] (-) TimerEvent: {}
+[3.639460] (-) TimerEvent: {}
+[3.743513] (-) TimerEvent: {}
+[3.846255] (-) TimerEvent: {}
+[3.950385] (-) TimerEvent: {}
+[4.054410] (-) TimerEvent: {}
+[4.130527] (yolo_zed_detector) StdoutLine: {'line': b'running develop\n'}
+[4.155772] (-) TimerEvent: {}
+[4.260337] (-) TimerEvent: {}
+[4.362992] (-) TimerEvent: {}
+[4.467679] (-) TimerEvent: {}
+[4.572341] (-) TimerEvent: {}
+[4.676417] (-) TimerEvent: {}
+[4.780787] (-) TimerEvent: {}
+[4.843931] (yolo_zed_detector) StdoutLine: {'line': b'running egg_info\n'}
+[4.882460] (-) TimerEvent: {}
+[4.933113] (yolo_zed_detector) StdoutLine: {'line': b'writing yolo_zed_detector.egg-info/PKG-INFO\n'}
+[4.984563] (-) TimerEvent: {}
+[5.000596] (yolo_zed_detector) StdoutLine: {'line': b'writing dependency_links to yolo_zed_detector.egg-info/dependency_links.txt\n'}
+[5.088001] (-) TimerEvent: {}
+[5.191795] (-) TimerEvent: {}
+[5.210463] (yolo_zed_detector) StdoutLine: {'line': b'writing entry points to yolo_zed_detector.egg-info/entry_points.txt\n'}
+[5.295372] (-) TimerEvent: {}
+[5.349410] (yolo_zed_detector) StdoutLine: {'line': b'writing requirements to yolo_zed_detector.egg-info/requires.txt\n'}
+[5.397194] (-) TimerEvent: {}
+[5.419532] (yolo_zed_detector) StdoutLine: {'line': b'writing top-level names to yolo_zed_detector.egg-info/top_level.txt\n'}
+[5.500259] (-) TimerEvent: {}
+[5.539583] (yolo_zed_detector) StdoutLine: {'line': b"reading manifest file 'yolo_zed_detector.egg-info/SOURCES.txt'\n"}
+[5.542204] (yolo_zed_detector) StdoutLine: {'line': b"writing manifest file 'yolo_zed_detector.egg-info/SOURCES.txt'\n"}
+[5.602961] (-) TimerEvent: {}
+[5.682860] (yolo_zed_detector) StdoutLine: {'line': b'running build_ext\n'}
+[5.683879] (yolo_zed_detector) StdoutLine: {'line': b'Creating /home/thoma/yolo-ros/install/yolo_zed_detector/lib/python3.10/site-packages/yolo-zed-detector.egg-link (link to .)\n'}
+[5.684764] (yolo_zed_detector) StdoutLine: {'line': b'Installing yolo_zed_node script to /home/thoma/yolo-ros/install/yolo_zed_detector/lib/yolo_zed_detector\n'}
+[5.685409] (yolo_zed_detector) StdoutLine: {'line': b'\n'}
+[5.685551] (yolo_zed_detector) StdoutLine: {'line': b'Installed /home/thoma/yolo-ros/build/yolo_zed_detector\n'}
+[5.685616] (yolo_zed_detector) StdoutLine: {'line': b'running symlink_data\n'}
+[5.704046] (-) TimerEvent: {}
+[5.754482] (yolo_zed_detector) CommandEnded: {'returncode': 0}
+[5.787831] (yolo_zed_detector) JobEnded: {'identifier': 'yolo_zed_detector', 'rc': 0}
+[5.791656] (-) EventReactorShutdown: {}

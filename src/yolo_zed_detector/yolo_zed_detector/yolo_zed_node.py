@@ -78,7 +78,7 @@ class YoloZedNode(Node):
         #   self._classes = _load_classes(classes_yaml)
         #   self._num_classes = len(self._classes)
         self.get_logger().info('Loading yolo11n...')
-        self._model = YOLO('yolo11n.pt')
+        self._model = YOLO('custom0.pt')
         self._classes = [self._model.names[i] for i in sorted(self._model.names.keys())]
         self._num_classes = len(self._classes)
         self.get_logger().info(f'yolo11n loaded — {self._num_classes} classes')
